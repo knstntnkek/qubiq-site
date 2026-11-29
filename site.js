@@ -8,10 +8,6 @@
       en: plat => "Detected · " + plat,
       ru: plat => "Похоже, у вас " + plat,
     },
-    downloadFor: {
-      en: plat => "Download for " + plat,
-      ru: plat => "Скачать для " + plat,
-    },
     platformName: {
       macos: "macOS", windows: "Windows", linux: "Linux", android: "Android",
     },
@@ -106,8 +102,6 @@
       const first = row.parentElement.querySelector(".prow");
       if (first && first !== row) row.parentElement.insertBefore(row, first);
     }
-    const cta = document.getElementById("cta-download");
-    if (cta) cta.textContent = S.downloadFor[LANG](S.platformName[platform]);
   }
 
   // ---- release metadata: version + date from downloads/release.json
