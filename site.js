@@ -1,18 +1,23 @@
-// Modal hub cards — open/close, ESC and backdrop handling.
+// Site interactions: language switch carry-over, theme toggle, support/
+// documents modals, platform auto-detection and release metadata.
 (function () {
   const LANG = document.documentElement.lang.startsWith("ru") ? "ru" : "en";
   const ROOT = document.documentElement.dataset.root || "";
   const S = {
-    mb:        { en: "MB",        ru: "МБ" },
-    published: { en: "published", ru: "опубликовано" },
-    iosReq: {
-      en: "iOS 16+ · sideload or enterprise signing",
-      ru: "iOS 16+ · sideload или корпоративная подпись",
+    detected: {
+      en: plat => "Detected · " + plat,
+      ru: plat => "Похоже, у вас " + plat,
+    },
+    downloadFor: {
+      en: plat => "Download for " + plat,
+      ru: plat => "Скачать для " + plat,
+    },
+    platformName: {
+      macos: "macOS", windows: "Windows", linux: "Linux", android: "Android",
     },
   };
-  const t = k => S[k][LANG];
 
-  // language switch: carry the current query + hash across languages
+  // ---- language switch: carry the current query + hash across languages
   const langSwitch = document.querySelector("a.lang-switch");
   if (langSwitch) {
     langSwitch.addEventListener("click", () => {
@@ -30,119 +35,99 @@
   addEventListener("popstate", syncLangSwitch);
   document.addEventListener("docs:rendered", syncLangSwitch);
 
+  // ---- theme toggle
+  document.querySelectorAll(".theme-toggle").forEach(btn => {
+    btn.addEventListener("click", () => {
+      if (window.QubiqTheme) window.QubiqTheme.toggle();
+    });
+  });
+
+  // ---- modals (support / documents)
   const open = id => {
     const m = document.getElementById(id);
     if (!m) return;
     m.hidden = false;
-    document.body.classList.add('modal-open');
-    const card = m.querySelector('.modal-card');
-    if (card) card.focus();
+    document.body.classList.add("modal-open");
   };
   const close = m => {
     m.hidden = true;
-    document.body.classList.remove('modal-open');
+    document.body.classList.remove("modal-open");
   };
 
-  document.querySelectorAll('[data-modal]').forEach(el => {
-    el.addEventListener('click', e => {
+  document.querySelectorAll("[data-modal]").forEach(el => {
+    el.addEventListener("click", e => {
       e.preventDefault();
       open(el.dataset.modal);
     });
   });
 
-  document.querySelectorAll('.modal').forEach(m => {
-    m.addEventListener('click', e => {
-      if (e.target === m || e.target.closest('[data-close]')) close(m);
+  document.querySelectorAll(".modal").forEach(m => {
+    m.addEventListener("click", e => {
+      if (e.target === m || e.target.closest("[data-close]")) close(m);
     });
   });
 
-  document.addEventListener('keydown', e => {
-    if (e.key !== 'Escape') return;
-    document.querySelectorAll('.modal:not([hidden])').forEach(close);
+  document.addEventListener("keydown", e => {
+    if (e.key !== "Escape") return;
+    document.querySelectorAll(".modal:not([hidden])").forEach(close);
   });
 
-  // deep links: index.html#modal-download opens that modal on load
-  const h = location.hash.replace(/^#/, "");
-  if (h && document.getElementById(h) && document.getElementById(h).classList.contains('modal')) {
-    open(h);
+  // deep links: index.html#modal-support opens that modal — both on load
+  // and when the hash changes while already on the page
+  const openHashModal = () => {
+    const h = location.hash.replace(/^#/, "");
+    const el = h && document.getElementById(h);
+    if (el && el.classList.contains("modal")) open(h);
+  };
+  openHashModal();
+  addEventListener("hashchange", openHashModal);
+
+  // ---- platform auto-detection: expand the matching row, personalize CTA.
+  // Architecture is never auto-picked — macOS keeps both buttons, because
+  // browsers cannot reliably report Apple silicon vs Intel.
+  const detectPlatform = () => {
+    const ua = navigator.userAgent;
+    if (/android/i.test(ua)) return "android";
+    if (/windows/i.test(ua)) return "windows";
+    if (/iphone|ipad|ipod/i.test(ua)) return "";
+    if (/macintosh|mac os x/i.test(ua)) return "macos";
+    if (/linux/i.test(ua)) return "linux";
+    return "";
+  };
+
+  const platform = detectPlatform();
+  if (platform) {
+    const row = document.querySelector(`.prow[data-platform="${platform}"]`);
+    if (row) {
+      row.classList.add("detected");
+      const tag = row.querySelector("[data-det-tag]");
+      if (tag) tag.textContent = S.detected[LANG](S.platformName[platform]);
+      // move the detected row directly under the panel header
+      const first = row.parentElement.querySelector(".prow");
+      if (first && first !== row) row.parentElement.insertBefore(row, first);
+    }
+    const cta = document.getElementById("cta-download");
+    if (cta) cta.textContent = S.downloadFor[LANG](S.platformName[platform]);
   }
 
-  // Download modal: replace static platform rows with direct package
-  // links once downloads/release.json exists (the Azure pipeline pushes
-  // it on tag and merge builds). Platforms absent from the manifest
-  // keep their "soon" placeholder row.
-  const labels = { windows: 'Windows', linux: 'Linux', macos: 'macOS',
-                   android: 'Android', ios: 'iOS / iPadOS' };
-  const platformOrder = { windows: 0, macos: 1, linux: 2,
-                          ios: 3, android: 4 };
-  const requirements = {
-    windows: 'Windows 10 20H2+',
-    linux: 'glibc 2.39+',
-    macos: 'macOS 13+ · System Extension',
-    android: 'Android 10+',
-    ios: t('iosReq'),
-  };
-  let downloadsHydrated = false;
-  let downloadsLoading = false;
-  const hydrateDownloads = () => {
-    if (downloadsHydrated || downloadsLoading) return;
-    downloadsLoading = true;
-    fetch(ROOT + 'downloads/release.json')
-      .then(r => r.ok ? r.json() : null)
+  // ---- release metadata: version + date from downloads/release.json
+  const relTag = document.getElementById("rel-tag");
+  if (relTag) {
+    fetch(ROOT + "downloads/release.json")
+      .then(r => (r.ok ? r.json() : null))
       .then(m => {
-        downloadsLoading = false;
-        const files = m && Array.isArray(m.files) ? m.files : [];
-        const cols = document.querySelectorAll('#modal-download .modal-col');
-        if (!files.length || cols.length < 2) return;
-
-        const parsed = files.map(f => {
-          const mm = f.name.match(/^Qubiq-(windows|linux|macos|android|ios)(?:-(.+))?\.(exe|dmg|apk|ipa|deb|rpm|zip)$/);
-          if (!mm) return null;
-          const [, plat, arch, ext] = mm;
-          const rawArch = (arch || '').toLowerCase();
-          const archText = rawArch === 'amd64' || rawArch === 'x86_64' ? 'x64'
-            : rawArch === 'aarch64' || rawArch === 'arm64' ? 'ARM64'
-            : (arch || '').replaceAll('_', ' ');
-          const mb = (f.bytes / 1048576).toFixed(1);
-          const requirement = plat === 'windows' &&
-            (rawArch === 'aarch64' || rawArch === 'arm64')
-            ? 'Windows 11'
-            : requirements[plat];
-          return { plat, html: `<a class="dl-row" href="${ROOT}downloads/${f.name}">
-            <span class="dl-main">
-              <span class="dl-name">${labels[plat]}${archText ? ' ' + archText : ''}</span>
-              <span class="dl-meta">.${ext} · ${mb} ${t('mb')} · ${requirement}</span>
-            </span>
-            <span class="dl-arrow">↓</span>
-          </a>` };
-        }).filter(Boolean);
-        if (!parsed.length) return;
-        downloadsHydrated = true;
-
-        // first column desktop platforms, second column mobile
-        const desktop = /^(windows|linux|macos)$/;
-        [cols[0], cols[1]].forEach((col, i) => {
-          const slice = parsed.filter(p => i === 0 ? desktop.test(p.plat) : !desktop.test(p.plat))
-            .sort((a, b) => platformOrder[a.plat] - platformOrder[b.plat]);
-          if (!slice.length) return;
-          // drop the generic row for platforms the manifest covers
-          col.querySelectorAll('.dl-row').forEach(el => {
-            const name = el.querySelector('.dl-name').textContent;
-            if (slice.some(p => name.startsWith(labels[p.plat]))) el.remove();
-          });
-          slice.forEach(p => col.insertAdjacentHTML('beforeend', p.html));
-        });
-
-        const foot = document.querySelector('#modal-download .modal-foot');
-        if (foot && m.tag && m.tag !== 'main') {
-          foot.insertAdjacentHTML('afterbegin',
-            `<strong>${m.tag}</strong> — ${t('published')} ${String(m.published).slice(0, 10)}.<br>`);
+        if (!m || !m.tag) return;
+        let date = "";
+        if (m.published) {
+          const d = new Date(m.published);
+          if (!isNaN(d))
+            date = d.toLocaleDateString(LANG === "ru" ? "ru-RU" : "en-US", {
+              month: "short",
+              day: "numeric",
+            });
         }
+        relTag.textContent = date ? `${m.tag} · ${date}` : m.tag;
       })
-      .catch(() => { downloadsLoading = false; });
-  };
-
-  document.querySelectorAll('[data-modal="modal-download"]').forEach(el =>
-    el.addEventListener('click', hydrateDownloads));
-  if (h === 'modal-download') hydrateDownloads();
+      .catch(() => {});
+  }
 })();

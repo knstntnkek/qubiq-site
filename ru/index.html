@@ -4,10 +4,12 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <script src="../language.js?v=20261127-3"></script>
+<script src="../theme.js?v=20261129-1"></script>
+<meta name="theme-color" content="#0b0e15">
 <title>Qubiq — кроссплатформенный VPN-клиент для ваших серверов</title>
-<meta name="description" content="Qubiq — кроссплатформенный VPN-клиент на ядре Xray для macOS, Android, Windows и Linux — ваши серверы и подписки; без аккаунта и аналитики.">
+<meta name="description" content="Qubiq — кроссплатформенный VPN-клиент на ядре Xray для macOS, Windows, Linux и Android: импортируйте серверы или подписку и подключайтесь в один клик. Без аккаунта и телеметрии.">
 <meta property="og:title" content="Qubiq — один VPN-клиент для ваших устройств">
-<meta property="og:description" content="Кроссплатформенный VPN-клиент на ядре Xray для macOS, Android, Windows и Linux. Ваши серверы, ваша маршрутизация — без аккаунтов и телеметрии.">
+<meta property="og:description" content="Кроссплатформенный Xray-клиент для macOS, Windows, Linux и Android. Ваши серверы, ваша маршрутизация — без аккаунта и телеметрии в приложении.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://knstntnkek.github.io/qubiq-site/ru/">
 <meta property="og:site_name" content="Qubiq">
@@ -16,7 +18,7 @@
 <meta property="og:image:height" content="1024">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Qubiq — один VPN-клиент для ваших устройств">
-<meta name="twitter:description" content="Кроссплатформенный VPN-клиент на ядре Xray для macOS, Android, Windows и Linux. Ваши серверы, ваша маршрутизация — без аккаунтов и телеметрии.">
+<meta name="twitter:description" content="Кроссплатформенный Xray-клиент для macOS, Windows, Linux и Android. Ваши серверы, ваша маршрутизация — без аккаунта и телеметрии в приложении.">
 <meta name="twitter:image" content="https://knstntnkek.github.io/qubiq-site/og.png">
 <link rel="canonical" href="https://knstntnkek.github.io/qubiq-site/ru/">
 <link rel="alternate" hreflang="en" href="https://knstntnkek.github.io/qubiq-site/">
@@ -30,7 +32,7 @@
   "name": "Qubiq",
   "url": "https://knstntnkek.github.io/qubiq-site/ru/",
   "downloadUrl": "https://knstntnkek.github.io/qubiq-site/ru/",
-  "operatingSystem": "macOS, Android, Windows, Linux",
+  "operatingSystem": "macOS, Windows, Linux, Android",
   "applicationCategory": "UtilitiesApplication",
   "description": "Кроссплатформенный VPN-клиент на ядре Xray для телефонов, планшетов и компьютеров. Используйте свои серверы или подписку — без аккаунтов и аналитики.",
   "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
@@ -41,13 +43,13 @@
 <link rel="apple-touch-icon" href="../icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../style.css?v=20261127-2">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css?v=20261129-1">
 </head>
 <body>
 
-<div class="bg-glow teal" aria-hidden="true"></div>
-<div class="bg-glow violet" aria-hidden="true"></div>
+<div class="bg-glow one" aria-hidden="true"></div>
+<div class="bg-glow two" aria-hidden="true"></div>
 
 <div class="page">
 
@@ -61,135 +63,128 @@
     </a>
     <nav>
       <ul class="nav-links">
-        <li><a href="#" data-modal="modal-download">Скачать</a></li>
+        <li><a href="#platforms" class="hide-narrow">Платформы</a></li>
+        <li><a href="#features" class="hide-narrow">Возможности</a></li>
         <li><a href="docs.html">Документация</a></li>
         <li><a href="#" data-modal="modal-support">Поддержка</a></li>
-        <li><a href="#" data-modal="modal-documents">Документы</a></li>
         <li><a class="lang-switch" href="../index.html" hreflang="en" lang="en" aria-label="English version">EN</a></li>
+        <li><button class="theme-toggle" type="button" aria-label="Переключить цветовую тему" title="Переключить цветовую тему"><svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg><svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg></button></li>
       </ul>
     </nav>
   </header>
 
   <main>
     <section class="hero">
-      <img class="hero-logo" src="../icon.png" alt="Qubiq">
-      <span class="hero-eyebrow">Для всех платформ · Приватность по умолчанию</span>
-      <h1>Ваши серверы. Ваши правила.<br><em>Один клиент для ваших устройств.</em></h1>
-      <p class="hero-sub">Qubiq — кроссплатформенный VPN-клиент на ядре
-      Xray. Qubiq не является VPN-провайдером — подключайте свои серверы
-      или подписку на macOS, Android, Windows и Linux.</p>
-      <div class="hero-cta">
-        <button class="btn btn-primary" data-modal="modal-download">
-          Скачать Qubiq
-        </button>
-        <a class="btn btn-ghost" href="docs.html">Читать руководство</a>
+      <div>
+        <span class="hero-eyebrow">macOS · Windows · Linux · Android</span>
+        <h1>Один быстрый клиент для <em>всех ваших VPN-серверов.</em></h1>
+        <p class="hero-sub">Импортируйте подписку или ссылку на сервер,
+        выберите узел — или позвольте Qubiq выбрать отзывчивый — и
+        подключитесь в один клик. Без аккаунта. Без телеметрии в приложении.</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#platforms" id="cta-download">Скачать Qubiq</a>
+          <a class="btn btn-ghost" href="#how">Как это работает</a>
+        </div>
+        <p class="hero-trust">Бесплатно · ядро Xray · Ваши серверы, а не VPN-провайдер</p>
       </div>
-      <div class="platform-chips">
-        <span>macOS 13+</span>
-        <span>Android 10+</span><span>Windows 10+</span><span>Linux</span>
+
+      <div class="dl-panel" id="platforms">
+        <div class="dl-panelhead">
+          <h2>Выберите платформу</h2>
+          <span class="dl-release" id="rel-tag"></span>
+        </div>
+
+        <div class="prow" data-platform="macos">
+          <span class="det-tag" data-det-tag></span>
+          <div class="prow-main">
+            <span class="os-badge">mac</span>
+            <span class="prow-name"><b>macOS</b><small>macOS 13+ · System Extension</small></span>
+          </div>
+          <div class="prow-formats">
+            <a class="fmt pick" href="../downloads/Qubiq-macos-arm64.dmg">Apple silicon .dmg</a>
+            <a class="fmt" href="../downloads/Qubiq-macos-x86_64.dmg">Intel .dmg</a>
+          </div>
+        </div>
+
+        <div class="prow" data-platform="windows">
+          <span class="det-tag" data-det-tag></span>
+          <div class="prow-main">
+            <span class="os-badge">win</span>
+            <span class="prow-name"><b>Windows</b><small>Windows 10 20H2+ · x64</small></span>
+          </div>
+          <div class="prow-formats">
+            <a class="fmt pick" href="../downloads/Qubiq-windows-amd64.exe">Установщик .exe</a>
+            <a class="fmt" href="../downloads/Qubiq-windows-amd64.zip">Портативный .zip</a>
+          </div>
+        </div>
+
+        <div class="prow" data-platform="linux">
+          <span class="det-tag" data-det-tag></span>
+          <div class="prow-main">
+            <span class="os-badge">lnx</span>
+            <span class="prow-name"><b>Linux</b><small>Linux 5.3+ · glibc 2.39+ · x64</small></span>
+          </div>
+          <div class="prow-formats">
+            <a class="fmt pick" href="../downloads/Qubiq-linux-x86_64.deb">.deb</a>
+            <a class="fmt" href="../downloads/Qubiq-linux-x86_64.rpm">.rpm</a>
+            <a class="fmt" href="../downloads/Qubiq-linux-x86_64.zip">Портативный .zip</a>
+          </div>
+        </div>
+
+        <div class="prow" data-platform="android">
+          <span class="det-tag" data-det-tag></span>
+          <div class="prow-main">
+            <span class="os-badge">and</span>
+            <span class="prow-name"><b>Android</b><small>Android 10+ · ARM64</small></span>
+          </div>
+          <div class="prow-formats">
+            <a class="fmt pick" href="../downloads/Qubiq-android-arm64.apk">Файл .apk</a>
+          </div>
+        </div>
+
+        <p class="dl-footnote">При первом подключении система запросит
+        разрешение VPN — см. <a href="docs.html?page=getting-started">«Начало
+        работы»</a>.</p>
       </div>
     </section>
 
-    <section class="bento">
-      <button class="bento-card wide reveal" data-modal="modal-download">
-        <span class="bento-kicker">Загрузки</span>
-        <h2>Скачать для вашей платформы</h2>
-        <ul class="bento-list">
-          <li><b>macOS</b><small>dmg · x64 и ARM64 · System Extension</small></li>
-          <li><b>Android</b><small>ARM64 apk</small></li>
-          <li><b>Windows</b><small>exe / zip · x64</small></li>
-          <li><b>Linux</b><small>deb, rpm, zip · x64</small></li>
-        </ul>
-        <span class="bento-cta">Открыть загрузки →</span>
-      </button>
+    <div class="steps-row" id="how">
+      <div class="step-card reveal"><i>1</i><span><b>Добавьте источник</b><small>Подписка, ссылки, QR-код или файл</small></span></div>
+      <div class="step-card reveal"><i>2</i><span><b>Выберите сервер</b><small>Или автоматический выбор с учётом задержки</small></span></div>
+      <div class="step-card reveal"><i>3</i><span><b>Подключитесь</b><small>Управление из приложения, трея и виджетов</small></span></div>
+    </div>
 
-      <a class="bento-card third reveal" href="docs.html">
-        <span class="bento-kicker">Документация</span>
-        <h2>Документация</h2>
-        <p>Установка, подключение, подписки, продвинутая маршрутизация и
-        интеграция панели провайдера.</p>
-        <span class="bento-cta">Открыть документацию →</span>
-      </a>
+    <div class="band" aria-label="Поддерживаемые протоколы и транспорты">
+      <span>VLESS</span><span>VMess AEAD</span><span>Trojan</span><span>Shadowsocks</span><span>Hysteria2</span><span>WireGuard</span><span>SOCKS</span><span>TLS / REALITY</span><span>WebSocket</span><span>gRPC</span><span>XHTTP</span>
+    </div>
 
-      <a class="bento-card third reveal" href="docs.html?page=subscriptions#send-logs">
-        <span class="bento-kicker violet">Диагностика</span>
-        <h2>Отправить журналы</h2>
-        <p>Одно нажатие отправляет диагностический пакет с замаскированными
-        учётными данными и без URL вашей подписки.</p>
-        <span class="bento-cta">Как это работает →</span>
-      </a>
-
-      <a class="bento-card half reveal" href="privacy.html">
-        <span class="bento-kicker">Конфиденциальность</span>
-        <h2>Без аккаунта — ничего не уходит наружу</h2>
-        <p>Ни рекламы, ни аналитики, ни телеметрии, ни отчётов о сбоях.
-        Узлы и учётные данные остаются на вашем устройстве — журналы
-        уходят, только когда вы сами их отправляете.</p>
-        <span class="bento-cta">Политика конфиденциальности →</span>
-      </a>
-
-      <button class="bento-card half reveal" data-modal="modal-support">
-        <span class="bento-kicker neutral">Поддержка</span>
-        <h2>Нашли ошибку?</h2>
-        <p>Ошибки и пожелания отслеживаются на GitHub — при
-        проблемах с подключением приложите пакет «Отправить журналы».</p>
-        <span class="bento-cta">Получить помощь →</span>
-      </button>
-    </section>
-
-    <section class="providers" aria-labelledby="providers-title">
-      <span class="bento-kicker">Провайдерам</span>
-      <h2 id="providers-title">Ваша панель — внутри приложения</h2>
-      <p class="providers-sub">Qubiq читает заголовки подписки, которые ваша
-      панель уже отправляет, — и ещё несколько. Никаких SDK и регистраций.</p>
-      <div class="providers-grid">
-        <div class="provider-feature">
-          <h3>Ваше оформление</h3>
-          <p>Провайдеры могут применять свои цвета и логотип, пока их
-          подписка используется.</p>
-        </div>
-        <div class="provider-feature">
-          <h3>Тариф и поддержка</h3>
-          <p>Подписки могут показывать трафик и срок, объявления,
-          поддержку и ссылку на сайт провайдера.</p>
-        </div>
-        <div class="provider-feature">
-          <h3>Домен заблокирован? Переезжайте</h3>
-          <p>Подписки могут переезжать на новый адрес или использовать
-          зеркало, когда провайдер меняет домен.</p>
-        </div>
-        <div class="provider-feature">
-          <h3>Импорт в одно нажатие</h3>
-          <p>Кнопка «Добавить в Qubiq» открывает заполненную форму —
-          ничего не сохраняется без подтверждения пользователя.</p>
-        </div>
+    <section class="features" id="features">
+      <div class="feature">
+        <div class="feature-kicker">Быстро по умолчанию</div>
+        <h3>Выбор с учётом задержки</h3>
+        <p>Автоматический выбор и балансировка предпочитают отзывчивые
+        рабочие маршруты для новых подключений.</p>
       </div>
-      <div class="providers-cta">
-        <a class="btn btn-primary" href="docs.html?page=providers">Руководство провайдера</a>
-        <a class="btn btn-ghost" href="docs.html?page=providers#link-builder">Создать ссылку «Добавить в Qubiq»</a>
+      <div class="feature">
+        <div class="feature-kicker">Просто каждый день</div>
+        <h3>Подключение в один клик</h3>
+        <p>Окно приложения, трей, виджеты или быстрые настройки. Туннель
+        продолжает работать после закрытия приложения.</p>
+      </div>
+      <div class="feature">
+        <div class="feature-kicker">Приватно по умолчанию</div>
+        <h3>Без аккаунта</h3>
+        <p>В приложении нет рекламы, аналитики, телеметрии и отчётов о
+        сбоях. Серверы и учётные данные остаются на вашем устройстве.</p>
       </div>
     </section>
 
-    <section class="steps">
-      <div class="step">
-        <p class="step-num">01</p>
-        <h3>Добавьте источник</h3>
-        <p>Вставьте ссылки, импортируйте конфигурацию Xray или добавьте
-        подписку — Qubiq сам определит формат.</p>
-      </div>
-      <div class="step">
-        <p class="step-num">02</p>
-        <h3>Выберите сервер</h3>
-        <p>Проверьте задержку и нажмите строку, чтобы выбрать сервер, —
-        или доверьте выбор автоматическому режиму.</p>
-      </div>
-      <div class="step">
-        <p class="step-num">03</p>
-        <h3>Нажмите кнопку</h3>
-        <p>Qubiq подключается. Значок в трее и виджеты показывают
-        состояние; при ошибке будет понятно, что пошло не так.</p>
-      </div>
-    </section>
+    <div class="notebar">
+      <span><b>Глубокая настройка.</b> Qubiq поддерживает брендинг подписки,
+      метаданные и продвинутую конфигурацию для провайдеров и опытных
+      пользователей.</span>
+      <a class="nblink" href="docs.html?page=providers">Документация для провайдеров</a>
+    </div>
   </main>
 
   <footer class="footer">
@@ -198,54 +193,13 @@
       <a href="docs.html">Документация</a>
       <a href="https://github.com/knstntnkek/qubiq-site/issues">Ошибки и идеи</a>
       <a href="privacy.html">Конфиденциальность</a>
+      <a href="#" data-modal="modal-documents">Документы</a>
     </div>
   </footer>
 
 </div>
 
 <!-- MODALS -->
-<div class="modal" id="modal-download" hidden>
-  <div class="modal-card" role="dialog" aria-modal="true" aria-label="Скачать Qubiq">
-    <button class="modal-x" data-close aria-label="Закрыть">×</button>
-    <h2 class="modal-title">Скачать</h2>
-    <p class="modal-sub">Выберите платформу, чтобы скачать Qubiq.</p>
-    <div class="modal-cols">
-      <div class="modal-col">
-        <p class="modal-col-title">Компьютер</p>
-        <div class="dl-row dl-static">
-          <span class="dl-main">
-            <span class="dl-name">Windows</span>
-            <span class="dl-meta">x64 · exe, zip · Windows 10 20H2+ · скоро</span>
-          </span>
-        </div>
-        <div class="dl-row dl-static">
-          <span class="dl-main">
-            <span class="dl-name">macOS</span>
-            <span class="dl-meta">x64 / ARM64 · dmg · macOS 13+ · System Extension · скоро</span>
-          </span>
-        </div>
-        <div class="dl-row dl-static">
-          <span class="dl-main">
-            <span class="dl-name">Linux</span>
-            <span class="dl-meta">x64 · deb, rpm, zip · glibc 2.39+ · скоро</span>
-          </span>
-        </div>
-      </div>
-      <div class="modal-col">
-        <p class="modal-col-title">Мобильные</p>
-        <div class="dl-row dl-static">
-          <span class="dl-main">
-            <span class="dl-name">Android</span>
-            <span class="dl-meta">ARM64 apk · Android 10+ · скоро</span>
-          </span>
-        </div>
-      </div>
-    </div>
-    <p class="modal-foot">При первом подключении система спросит разрешение
-    VPN — см. <a href="docs.html?page=getting-started">«Начало работы»</a>.</p>
-  </div>
-</div>
-
 <div class="modal" id="modal-support" hidden>
   <div class="modal-card" role="dialog" aria-modal="true" aria-label="Поддержка">
     <button class="modal-x" data-close aria-label="Закрыть">×</button>
@@ -293,12 +247,6 @@
           </span>
           <span class="dl-arrow">→</span>
         </a>
-        <div class="dl-row dl-static">
-          <span class="dl-main">
-            <span class="dl-name">Лицензия</span>
-            <span class="dl-meta">проприетарная · все права защищены</span>
-          </span>
-        </div>
       </div>
       <div class="modal-col">
         <a class="dl-row" href="https://github.com/XTLS/libXray">
@@ -310,10 +258,11 @@
         </a>
       </div>
     </div>
+    <p class="modal-foot">Лицензия: проприетарная, все права защищены.</p>
   </div>
 </div>
 
-<script src="../site.js?v=20261127-3"></script>
+<script src="../site.js?v=20261129-1"></script>
 <script data-goatcounter="https://konstantin11.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>
 </html>

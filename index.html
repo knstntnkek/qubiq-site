@@ -4,10 +4,12 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <script src="language.js?v=20261127-3"></script>
+<script src="theme.js?v=20261129-1"></script>
+<meta name="theme-color" content="#0b0e15">
 <title>Qubiq — a cross-platform VPN client for your own servers</title>
-<meta name="description" content="Qubiq is a cross-platform VPN client built on the Xray core for macOS, Android, Windows and Linux — your own servers and subscriptions; no account and no analytics.">
+<meta name="description" content="Qubiq is a cross-platform VPN client built on the Xray core for macOS, Windows, Linux and Android — import your servers or subscription and connect in one click. No account, no app telemetry.">
 <meta property="og:title" content="Qubiq — one VPN client for your devices">
-<meta property="og:description" content="Cross-platform VPN client built on the Xray core for macOS, Android, Windows and Linux. Your servers, your routing — no accounts, no telemetry.">
+<meta property="og:description" content="Cross-platform Xray client for macOS, Windows, Linux and Android. Your servers, your routing — no account, no app telemetry.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://knstntnkek.github.io/qubiq-site/">
 <meta property="og:site_name" content="Qubiq">
@@ -16,7 +18,7 @@
 <meta property="og:image:height" content="1024">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Qubiq — one VPN client for your devices">
-<meta name="twitter:description" content="Cross-platform VPN client built on the Xray core for macOS, Android, Windows and Linux. Your servers, your routing — no accounts, no telemetry.">
+<meta name="twitter:description" content="Cross-platform Xray client for macOS, Windows, Linux and Android. Your servers, your routing — no account, no app telemetry.">
 <meta name="twitter:image" content="https://knstntnkek.github.io/qubiq-site/og.png">
 <link rel="canonical" href="https://knstntnkek.github.io/qubiq-site/">
 <link rel="alternate" hreflang="en" href="https://knstntnkek.github.io/qubiq-site/">
@@ -30,7 +32,7 @@
   "name": "Qubiq",
   "url": "https://knstntnkek.github.io/qubiq-site/",
   "downloadUrl": "https://knstntnkek.github.io/qubiq-site/",
-  "operatingSystem": "macOS, Android, Windows, Linux",
+  "operatingSystem": "macOS, Windows, Linux, Android",
   "applicationCategory": "UtilitiesApplication",
   "description": "A cross-platform VPN client built on the Xray core for phones, tablets and desktops. Use your own servers or subscription — no accounts, no analytics.",
   "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
@@ -41,13 +43,13 @@
 <link rel="apple-touch-icon" href="icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=20261127-2">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=20261129-1">
 </head>
 <body>
 
-<div class="bg-glow teal" aria-hidden="true"></div>
-<div class="bg-glow violet" aria-hidden="true"></div>
+<div class="bg-glow one" aria-hidden="true"></div>
+<div class="bg-glow two" aria-hidden="true"></div>
 
 <div class="page">
 
@@ -61,136 +63,127 @@
     </a>
     <nav>
       <ul class="nav-links">
-        <li><a href="#" data-modal="modal-download">Download</a></li>
+        <li><a href="#platforms" class="hide-narrow">Platforms</a></li>
+        <li><a href="#features" class="hide-narrow">Features</a></li>
         <li><a href="docs.html">Documentation</a></li>
         <li><a href="#" data-modal="modal-support">Support</a></li>
-        <li><a href="#" data-modal="modal-documents">Documents</a></li>
         <li><a class="lang-switch" href="ru/index.html" hreflang="ru" lang="ru" aria-label="Русская версия">RU</a></li>
+        <li><button class="theme-toggle" type="button" aria-label="Toggle color theme" title="Toggle color theme"><svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg><svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg></button></li>
       </ul>
     </nav>
   </header>
 
   <main>
     <section class="hero">
-      <img class="hero-logo" src="icon.png" alt="Qubiq">
-      <span class="hero-eyebrow">Cross-platform · Private by design</span>
-      <h1>Your servers. Your rules.<br><em>One client for your devices.</em></h1>
-      <p class="hero-sub">Qubiq is a cross-platform VPN client built on the
-      Xray core. It is not a VPN provider — connect your own servers
-      or subscription on macOS, Android, Windows and Linux.</p>
-      <div class="hero-cta">
-        <button class="btn btn-primary" data-modal="modal-download">
-          Download Qubiq
-        </button>
-        <a class="btn btn-ghost" href="docs.html">Read the guide</a>
+      <div>
+        <span class="hero-eyebrow">macOS · Windows · Linux · Android</span>
+        <h1>One fast client for <em>all your VPN servers.</em></h1>
+        <p class="hero-sub">Import a subscription or server link, pick a node —
+        or let Qubiq choose a responsive one — and connect in one click.
+        No account. No app telemetry.</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#platforms" id="cta-download">Download Qubiq</a>
+          <a class="btn btn-ghost" href="#how">How it works</a>
+        </div>
+        <p class="hero-trust">Free · Xray core · Your servers, not a VPN provider</p>
       </div>
-      <div class="platform-chips">
-        <span>macOS 13+</span>
-        <span>Android 10+</span><span>Windows 10+</span><span>Linux</span>
+
+      <div class="dl-panel" id="platforms">
+        <div class="dl-panelhead">
+          <h2>Choose your platform</h2>
+          <span class="dl-release" id="rel-tag"></span>
+        </div>
+
+        <div class="prow" data-platform="macos">
+          <span class="det-tag" data-det-tag></span>
+          <div class="prow-main">
+            <span class="os-badge">mac</span>
+            <span class="prow-name"><b>macOS</b><small>macOS 13+ · System Extension</small></span>
+          </div>
+          <div class="prow-formats">
+            <a class="fmt pick" href="downloads/Qubiq-macos-arm64.dmg">Apple silicon .dmg</a>
+            <a class="fmt" href="downloads/Qubiq-macos-x86_64.dmg">Intel .dmg</a>
+          </div>
+        </div>
+
+        <div class="prow" data-platform="windows">
+          <span class="det-tag" data-det-tag></span>
+          <div class="prow-main">
+            <span class="os-badge">win</span>
+            <span class="prow-name"><b>Windows</b><small>Windows 10 20H2+ · x64</small></span>
+          </div>
+          <div class="prow-formats">
+            <a class="fmt pick" href="downloads/Qubiq-windows-amd64.exe">Installer .exe</a>
+            <a class="fmt" href="downloads/Qubiq-windows-amd64.zip">Portable .zip</a>
+          </div>
+        </div>
+
+        <div class="prow" data-platform="linux">
+          <span class="det-tag" data-det-tag></span>
+          <div class="prow-main">
+            <span class="os-badge">lnx</span>
+            <span class="prow-name"><b>Linux</b><small>Linux 5.3+ · glibc 2.39+ · x64</small></span>
+          </div>
+          <div class="prow-formats">
+            <a class="fmt pick" href="downloads/Qubiq-linux-x86_64.deb">.deb</a>
+            <a class="fmt" href="downloads/Qubiq-linux-x86_64.rpm">.rpm</a>
+            <a class="fmt" href="downloads/Qubiq-linux-x86_64.zip">Portable .zip</a>
+          </div>
+        </div>
+
+        <div class="prow" data-platform="android">
+          <span class="det-tag" data-det-tag></span>
+          <div class="prow-main">
+            <span class="os-badge">and</span>
+            <span class="prow-name"><b>Android</b><small>Android 10+ · ARM64</small></span>
+          </div>
+          <div class="prow-formats">
+            <a class="fmt pick" href="downloads/Qubiq-android-arm64.apk">Direct .apk</a>
+          </div>
+        </div>
+
+        <p class="dl-footnote">When you first connect, the system asks for
+        VPN permission — see <a href="docs.html?page=getting-started">Getting
+        started</a>.</p>
       </div>
     </section>
 
-    <section class="bento">
-      <button class="bento-card wide reveal" data-modal="modal-download">
-        <span class="bento-kicker">Downloads</span>
-        <h2>Download for your platform</h2>
-        <ul class="bento-list">
-          <li><b>macOS</b><small>dmg · x64 and ARM64 · System Extension</small></li>
-          <li><b>Android</b><small>ARM64 apk</small></li>
-          <li><b>Windows</b><small>exe / zip · x64</small></li>
-          <li><b>Linux</b><small>deb, rpm, zip · x64</small></li>
-        </ul>
-        <span class="bento-cta">Open downloads →</span>
-      </button>
+    <div class="steps-row" id="how">
+      <div class="step-card reveal"><i>1</i><span><b>Add your source</b><small>Subscription, share links, QR code or file</small></span></div>
+      <div class="step-card reveal"><i>2</i><span><b>Choose a server</b><small>Or use latency-aware automatic selection</small></span></div>
+      <div class="step-card reveal"><i>3</i><span><b>Connect once</b><small>Control it from the app, tray or widgets</small></span></div>
+    </div>
 
-      <a class="bento-card third reveal" href="docs.html">
-        <span class="bento-kicker">Documentation</span>
-        <h2>Documentation</h2>
-        <p>Install, connect, use subscriptions, tune advanced routing or
-        integrate a provider panel.</p>
-        <span class="bento-cta">Browse the docs →</span>
-      </a>
+    <div class="band" aria-label="Supported protocols and transports">
+      <span>VLESS</span><span>VMess AEAD</span><span>Trojan</span><span>Shadowsocks</span><span>Hysteria2</span><span>WireGuard</span><span>SOCKS</span><span>TLS / REALITY</span><span>WebSocket</span><span>gRPC</span><span>XHTTP</span>
+    </div>
 
-      <a class="bento-card third reveal" href="docs.html?page=subscriptions#send-logs">
-        <span class="bento-kicker violet">Diagnostics</span>
-        <h2>Send logs</h2>
-        <p>One tap shares a diagnostics bundle with credentials redacted
-        and your subscription URL removed.</p>
-        <span class="bento-cta">How it works →</span>
-      </a>
-
-      <a class="bento-card half reveal" href="privacy.html">
-        <span class="bento-kicker">Privacy</span>
-        <h2>No account, nothing phoned home</h2>
-        <p>No ads, analytics, telemetry or crash reporting. Nodes and
-        credentials stay on your device — logs leave only
-        when you share them.</p>
-        <span class="bento-cta">Privacy policy →</span>
-      </a>
-
-      <button class="bento-card half reveal" data-modal="modal-support">
-        <span class="bento-kicker neutral">Support</span>
-        <h2>Found a bug?</h2>
-        <p>Issues and feature requests are tracked on GitHub —
-        attach a Send logs bundle for connection problems.</p>
-        <span class="bento-cta">Get help →</span>
-      </button>
-    </section>
-
-    <section class="providers" aria-labelledby="providers-title">
-      <span class="bento-kicker">For providers</span>
-      <h2 id="providers-title">Your panel, inside the app</h2>
-      <p class="providers-sub">Qubiq reads the subscription headers your
-      panel already sends — and a few more. No SDK and nothing to
-      register.</p>
-      <div class="providers-grid">
-        <div class="provider-feature">
-          <h3>Your branding</h3>
-          <p>Providers can apply their own colors and logo while their
-          subscription is in use.</p>
-        </div>
-        <div class="provider-feature">
-          <h3>Plan &amp; support</h3>
-          <p>Subscriptions can show usage and expiry, announcements,
-          support and provider website links.</p>
-        </div>
-        <div class="provider-feature">
-          <h3>Blocked domain? Move it</h3>
-          <p>Subscriptions can move to a new address or use a backup
-          mirror when the provider changes domains.</p>
-        </div>
-        <div class="provider-feature">
-          <h3>One-tap import</h3>
-          <p>An Add to Qubiq button opens a prefilled form — nothing is
-          saved until the user confirms.</p>
-        </div>
+    <section class="features" id="features">
+      <div class="feature">
+        <div class="feature-kicker">Fast by default</div>
+        <h3>Latency-aware selection</h3>
+        <p>Automatic selection and multi-entry balancing prefer responsive
+        working paths for new connections.</p>
       </div>
-      <div class="providers-cta">
-        <a class="btn btn-primary" href="docs.html?page=providers">Provider guide</a>
-        <a class="btn btn-ghost" href="docs.html?page=providers#link-builder">Build an Add to Qubiq link</a>
+      <div class="feature">
+        <div class="feature-kicker">Easy every day</div>
+        <h3>Connect in one click</h3>
+        <p>Use the app window, tray, widgets or quick settings. The tunnel
+        can keep running after the app closes.</p>
+      </div>
+      <div class="feature">
+        <div class="feature-kicker">Private by design</div>
+        <h3>No account required</h3>
+        <p>The app has no ads, analytics, telemetry or crash reporting.
+        Servers and credentials stay on your device.</p>
       </div>
     </section>
 
-    <section class="steps">
-      <div class="step">
-        <p class="step-num">01</p>
-        <h3>Add your source</h3>
-        <p>Paste share links, import an Xray configuration, or add a
-        subscription — Qubiq detects the format automatically.</p>
-      </div>
-      <div class="step">
-        <p class="step-num">02</p>
-        <h3>Pick a server</h3>
-        <p>Check latency and tap a row to choose it — or leave the choice
-        to automatic selection.</p>
-      </div>
-      <div class="step">
-        <p class="step-num">03</p>
-        <h3>Press the button</h3>
-        <p>Qubiq connects. Tray icon and widgets show status; if something
-        fails, the error explains what went wrong.</p>
-      </div>
-    </section>
+    <div class="notebar">
+      <span><b>Deep customization.</b> Qubiq supports subscription branding,
+      metadata and advanced configuration for providers and power users.</span>
+      <a class="nblink" href="docs.html?page=providers">Provider documentation</a>
+    </div>
   </main>
 
   <footer class="footer">
@@ -199,55 +192,13 @@
       <a href="docs.html">Documentation</a>
       <a href="https://github.com/knstntnkek/qubiq-site/issues">Issues</a>
       <a href="privacy.html">Privacy</a>
+      <a href="#" data-modal="modal-documents">Documents</a>
     </div>
   </footer>
 
 </div>
 
 <!-- MODALS -->
-<div class="modal" id="modal-download" hidden>
-  <div class="modal-card" role="dialog" aria-modal="true" aria-label="Download Qubiq">
-    <button class="modal-x" data-close aria-label="Close">×</button>
-    <h2 class="modal-title">Download</h2>
-    <p class="modal-sub">Choose your platform to download Qubiq.</p>
-    <div class="modal-cols">
-      <div class="modal-col">
-        <p class="modal-col-title">Desktop</p>
-        <div class="dl-row dl-static">
-          <span class="dl-main">
-            <span class="dl-name">Windows</span>
-            <span class="dl-meta">x64 · exe, zip · Windows 10 20H2+ · soon</span>
-          </span>
-        </div>
-        <div class="dl-row dl-static">
-          <span class="dl-main">
-            <span class="dl-name">macOS</span>
-            <span class="dl-meta">x64 / ARM64 · dmg · macOS 13+ · System Extension · soon</span>
-          </span>
-        </div>
-        <div class="dl-row dl-static">
-          <span class="dl-main">
-            <span class="dl-name">Linux</span>
-            <span class="dl-meta">x64 · deb, rpm, zip · glibc 2.39+ · soon</span>
-          </span>
-        </div>
-      </div>
-      <div class="modal-col">
-        <p class="modal-col-title">Mobile</p>
-        <div class="dl-row dl-static">
-          <span class="dl-main">
-            <span class="dl-name">Android</span>
-            <span class="dl-meta">ARM64 apk · Android 10+ · soon</span>
-          </span>
-        </div>
-      </div>
-    </div>
-    <p class="modal-foot">When you first connect, the system will ask for
-    VPN permission — see <a href="docs.html?page=getting-started">Getting
-    started</a>.</p>
-  </div>
-</div>
-
 <div class="modal" id="modal-support" hidden>
   <div class="modal-card" role="dialog" aria-modal="true" aria-label="Support">
     <button class="modal-x" data-close aria-label="Close">×</button>
@@ -294,12 +245,6 @@
           </span>
           <span class="dl-arrow">→</span>
         </a>
-        <div class="dl-row dl-static">
-          <span class="dl-main">
-            <span class="dl-name">License</span>
-            <span class="dl-meta">proprietary · all rights reserved</span>
-          </span>
-        </div>
       </div>
       <div class="modal-col">
         <a class="dl-row" href="https://github.com/XTLS/libXray">
@@ -311,10 +256,11 @@
         </a>
       </div>
     </div>
+    <p class="modal-foot">License: proprietary, all rights reserved.</p>
   </div>
 </div>
 
-<script src="site.js?v=20261127-3"></script>
+<script src="site.js?v=20261129-1"></script>
 <script data-goatcounter="https://konstantin11.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>
 </html>

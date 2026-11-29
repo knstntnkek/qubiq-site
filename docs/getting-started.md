@@ -7,7 +7,7 @@ Xray configuration, and Qubiq runs the tunnel.
 ## Install
 
 Download the package for your device from the
-[Download section](index.html#modal-download).
+[Download section](index.html#platforms).
 
 | Platform | Package | Requirements |
 | --- | --- | --- |
