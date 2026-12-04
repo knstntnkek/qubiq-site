@@ -14,7 +14,7 @@ Download the package for your device from the
 | macOS | `.dmg` (x64 or ARM64) | macOS 13+, Apple silicon or Intel |
 | Android | `.apk` (ARM64) | Android 10+ |
 | Windows | `.exe` or `.zip` (x64) | Windows 10 20H2+ |
-| Linux | `.deb`, `.rpm` or `.zip` (x64, ARM64) | Linux 5.3+, glibc 2.39+ |
+| Linux | `.deb`, `.rpm` or `.zip` (x64, ARM64) | glibc 2.35+ (Ubuntu 22.04 or compatible) |
 
 ## First run
 

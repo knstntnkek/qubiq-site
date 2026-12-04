@@ -14,7 +14,7 @@ Qubiq — кроссплатформенный VPN-клиент на ядре Xr
 | macOS | `.dmg` (x64 или ARM64) | macOS 13+, Apple silicon или Intel |
 | Android | `.apk` (ARM64) | Android 10+ |
 | Windows | `.exe` или `.zip` (x64) | Windows 10 20H2+ |
-| Linux | `.deb`, `.rpm` или `.zip` (x64, ARM64) | Linux 5.3+, glibc 2.39+ |
+| Linux | `.deb`, `.rpm` или `.zip` (x64, ARM64) | glibc 2.35+ (Ubuntu 22.04 или совместимый) |
 
 ## Первый запуск <!-- #first-run -->
 
