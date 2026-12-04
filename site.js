@@ -93,15 +93,21 @@
 
   const platform = detectPlatform();
   if (platform) {
-    const row = document.querySelector(`.prow[data-platform="${platform}"]`);
-    if (row) {
+    // a platform can span several rows (Linux x64 + ARM64 — architecture
+    // is never auto-picked, the user chooses); expand all of them
+    const rows = [...document.querySelectorAll(`.prow[data-platform="${platform}"]`)];
+    rows.forEach((row, i) => {
       row.classList.add("detected");
       const tag = row.querySelector("[data-det-tag]");
-      if (tag) tag.textContent = S.detected[LANG](S.platformName[platform]);
-      // move the detected row directly under the panel header
-      const first = row.parentElement.querySelector(".prow");
-      if (first && first !== row) row.parentElement.insertBefore(row, first);
-    }
+      if (i === 0) {
+        if (tag) tag.textContent = S.detected[LANG](S.platformName[platform]);
+      } else if (tag) tag.remove();
+    });
+    // move the detected rows directly under the panel header, keeping order
+    const first = rows[0] && rows[0].parentElement.querySelector(".prow");
+    if (first) rows.forEach(row => {
+      if (row !== first) row.parentElement.insertBefore(row, first);
+    });
   }
 
   // ---- release metadata: version + date from downloads/release.json
