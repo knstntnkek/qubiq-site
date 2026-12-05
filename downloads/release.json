@@ -1,7 +1,7 @@
 {
-  "tag": "v1.1.0",
-  "build": "44",
-  "published": "2026-12-01T22:25:49Z",
+  "tag": "v1.2.0",
+  "build": "50",
+  "published": "2026-12-05T06:15:38Z",
   "files": [
     {
       "name": "Qubiq-android-arm64.apk",
@@ -10,52 +10,52 @@
     },
     {
       "name": "Qubiq-linux-aarch64.deb",
-      "bytes": 37524062,
+      "bytes": 37521548,
       "url": "/qubiq-site/downloads/Qubiq-linux-aarch64.deb"
     },
     {
       "name": "Qubiq-linux-aarch64.rpm",
-      "bytes": 47242045,
+      "bytes": 47245453,
       "url": "/qubiq-site/downloads/Qubiq-linux-aarch64.rpm"
     },
     {
       "name": "Qubiq-linux-aarch64.zip",
-      "bytes": 51363556,
+      "bytes": 51364932,
       "url": "/qubiq-site/downloads/Qubiq-linux-aarch64.zip"
     },
     {
       "name": "Qubiq-linux-x86_64.deb",
-      "bytes": 40206126,
+      "bytes": 40216762,
       "url": "/qubiq-site/downloads/Qubiq-linux-x86_64.deb"
     },
     {
       "name": "Qubiq-linux-x86_64.rpm",
-      "bytes": 50172954,
+      "bytes": 50178305,
       "url": "/qubiq-site/downloads/Qubiq-linux-x86_64.rpm"
     },
     {
       "name": "Qubiq-linux-x86_64.zip",
-      "bytes": 55002803,
+      "bytes": 55008946,
       "url": "/qubiq-site/downloads/Qubiq-linux-x86_64.zip"
     },
     {
       "name": "Qubiq-macos-arm64.dmg",
-      "bytes": 49693538,
+      "bytes": 49698747,
       "url": "/qubiq-site/downloads/Qubiq-macos-arm64.dmg"
     },
     {
       "name": "Qubiq-macos-x86_64.dmg",
-      "bytes": 53954349,
+      "bytes": 53955937,
       "url": "/qubiq-site/downloads/Qubiq-macos-x86_64.dmg"
     },
     {
       "name": "Qubiq-windows-amd64.exe",
-      "bytes": 37639144,
+      "bytes": 37649659,
       "url": "/qubiq-site/downloads/Qubiq-windows-amd64.exe"
     },
     {
       "name": "Qubiq-windows-amd64.zip",
-      "bytes": 57342108,
+      "bytes": 57343771,
       "url": "/qubiq-site/downloads/Qubiq-windows-amd64.zip"
     }
   ]
