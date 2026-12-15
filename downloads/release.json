@@ -1,61 +1,61 @@
 {
-  "tag": "v1.2.0",
-  "build": "50",
-  "published": "2026-12-05T06:15:38Z",
+  "tag": "v1.3.0",
+  "build": "60",
+  "published": "2026-12-15T17:55:21Z",
   "files": [
     {
       "name": "Qubiq-android-arm64.apk",
-      "bytes": 84482012,
+      "bytes": 83318175,
       "url": "/qubiq-site/downloads/Qubiq-android-arm64.apk"
     },
     {
       "name": "Qubiq-linux-aarch64.deb",
-      "bytes": 37521548,
+      "bytes": 37635028,
       "url": "/qubiq-site/downloads/Qubiq-linux-aarch64.deb"
     },
     {
       "name": "Qubiq-linux-aarch64.rpm",
-      "bytes": 47245453,
+      "bytes": 47268956,
       "url": "/qubiq-site/downloads/Qubiq-linux-aarch64.rpm"
     },
     {
       "name": "Qubiq-linux-aarch64.zip",
-      "bytes": 51364932,
+      "bytes": 51336877,
       "url": "/qubiq-site/downloads/Qubiq-linux-aarch64.zip"
     },
     {
       "name": "Qubiq-linux-x86_64.deb",
-      "bytes": 40216762,
+      "bytes": 40234868,
       "url": "/qubiq-site/downloads/Qubiq-linux-x86_64.deb"
     },
     {
       "name": "Qubiq-linux-x86_64.rpm",
-      "bytes": 50178305,
+      "bytes": 50190422,
       "url": "/qubiq-site/downloads/Qubiq-linux-x86_64.rpm"
     },
     {
       "name": "Qubiq-linux-x86_64.zip",
-      "bytes": 55008946,
+      "bytes": 55005418,
       "url": "/qubiq-site/downloads/Qubiq-linux-x86_64.zip"
     },
     {
       "name": "Qubiq-macos-arm64.dmg",
-      "bytes": 49698747,
+      "bytes": 49928849,
       "url": "/qubiq-site/downloads/Qubiq-macos-arm64.dmg"
     },
     {
       "name": "Qubiq-macos-x86_64.dmg",
-      "bytes": 53955937,
+      "bytes": 54190409,
       "url": "/qubiq-site/downloads/Qubiq-macos-x86_64.dmg"
     },
     {
       "name": "Qubiq-windows-amd64.exe",
-      "bytes": 37649659,
+      "bytes": 37904018,
       "url": "/qubiq-site/downloads/Qubiq-windows-amd64.exe"
     },
     {
       "name": "Qubiq-windows-amd64.zip",
-      "bytes": 57343771,
+      "bytes": 57736631,
       "url": "/qubiq-site/downloads/Qubiq-windows-amd64.zip"
     }
   ]
