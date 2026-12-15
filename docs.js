@@ -136,7 +136,7 @@ function upgradeLegacyHash() {
     `${location.pathname}?page=${slug}${anchor ? "#" + anchor : ""}`);
 }
 
-const SITE_ORIGIN = "https://knstntnkek.github.io/qubiq-site";
+const SITE_ORIGIN = "https://qubiq.online";
 
 function setHead(selector, tag, attrs) {
   let el = document.head.querySelector(selector);

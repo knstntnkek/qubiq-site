@@ -1,8 +1,8 @@
 # qubiq-site
 
-Website for [Qubiq](https://knstntnkek.github.io/qubiq-site/) — a
+Website for [Qubiq](https://qubiq.online/) — a
 cross-platform Xray-core client. Static site on GitHub Pages:
-<https://knstntnkek.github.io/qubiq-site/>
+<https://qubiq.online/>
 
 No build step. `docs/*.md` pages render client-side via `docs.html` +
 `docs.js` (vendored `marked.min.js`); the page list lives in the `PAGES`
