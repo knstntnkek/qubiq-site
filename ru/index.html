@@ -6,10 +6,10 @@
 <script src="../language.js?v=20261127-3"></script>
 <script src="../theme.js?v=20261129-1"></script>
 <meta name="theme-color" content="#0b0e15">
-<title>Qubiq — кроссплатформенный VPN-клиент для ваших серверов</title>
-<meta name="description" content="Qubiq — кроссплатформенный VPN-клиент на ядре Xray для macOS, Windows, Linux и Android: импортируйте серверы или подписку и подключайтесь в один клик. Без аккаунта и телеметрии.">
-<meta property="og:title" content="Qubiq — один VPN-клиент для ваших устройств">
-<meta property="og:description" content="Кроссплатформенный Xray-клиент для macOS, Windows, Linux и Android. Ваши серверы, ваша маршрутизация — без аккаунта и телеметрии в приложении.">
+<title>Qubiq — быстрый и безопасный VPN-клиент для macOS, Windows, Linux и Android</title>
+<meta name="description" content="Qubiq — быстрый и безопасный VPN-клиент для macOS, Windows, Linux и Android. Подключение в один клик, учётные данные остаются на вашем устройстве, полная интеграция с вашим VPN-провайдером. Без аккаунта и телеметрии в приложении.">
+<meta property="og:title" content="Qubiq — быстрый и безопасный VPN, настроенный под вас">
+<meta property="og:description" content="Бесплатный VPN-клиент для macOS, Windows, Linux и Android: подключение в один клик, современные протоколы шифрования и полная интеграция с вашим VPN-провайдером. Без аккаунта и телеметрии в приложении.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://knstntnkek.github.io/qubiq-site/ru/">
 <meta property="og:site_name" content="Qubiq">
@@ -17,8 +17,8 @@
 <meta property="og:image:width" content="1024">
 <meta property="og:image:height" content="1024">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Qubiq — один VPN-клиент для ваших устройств">
-<meta name="twitter:description" content="Кроссплатформенный Xray-клиент для macOS, Windows, Linux и Android. Ваши серверы, ваша маршрутизация — без аккаунта и телеметрии в приложении.">
+<meta name="twitter:title" content="Qubiq — быстрый и безопасный VPN, настроенный под вас">
+<meta name="twitter:description" content="Бесплатный VPN-клиент для macOS, Windows, Linux и Android: подключение в один клик, современные протоколы шифрования и полная интеграция с вашим VPN-провайдером. Без аккаунта и телеметрии в приложении.">
 <meta name="twitter:image" content="https://knstntnkek.github.io/qubiq-site/og.png">
 <link rel="canonical" href="https://knstntnkek.github.io/qubiq-site/ru/">
 <link rel="alternate" hreflang="en" href="https://knstntnkek.github.io/qubiq-site/">
@@ -34,7 +34,7 @@
   "downloadUrl": "https://knstntnkek.github.io/qubiq-site/ru/",
   "operatingSystem": "macOS, Windows, Linux, Android",
   "applicationCategory": "UtilitiesApplication",
-  "description": "Кроссплатформенный VPN-клиент на ядре Xray для телефонов, планшетов и компьютеров. Используйте свои серверы или подписку — без аккаунтов и аналитики.",
+  "description": "Быстрый и безопасный VPN-клиент на ядре Xray для macOS, Windows, Linux и Android. Подписка вашего VPN-провайдера или собственные серверы — без аккаунтов и аналитики.",
   "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
   "author": { "@type": "Person", "name": "Konstantin Barinov" }
 }
@@ -44,7 +44,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../style.css?v=20261129-2">
+<link rel="stylesheet" href="../style.css?v=20261214-1">
 </head>
 <body>
 
@@ -63,6 +63,7 @@
     </a>
     <nav>
       <ul class="nav-links">
+        <li><a href="docs.html?page=providers">Провайдерам</a></li>
         <li><a href="docs.html">Документация</a></li>
         <li><a href="#" data-modal="modal-support">Поддержка</a></li>
         <li><a class="lang-switch" href="../index.html" hreflang="en" lang="en" aria-label="English version">EN</a></li>
@@ -74,17 +75,28 @@
   <main>
     <section class="hero">
       <div>
-        <span class="hero-eyebrow">macOS · Windows · Linux · Android</span>
-        <h1>Один быстрый клиент для <em>всех ваших VPN-серверов.</em></h1>
-        <p class="hero-sub">Импортируйте подписку или ссылку на сервер,
-        выберите узел — или позвольте Qubiq выбрать отзывчивый — и
-        подключитесь в один клик. Без аккаунта. Без телеметрии в приложении.</p>
-        <p class="hero-trust">Бесплатно · ядро Xray · Ваши серверы, а не VPN-провайдер</p>
+        <span class="hero-eyebrow">Бесплатно · macOS · Windows · Linux · Android</span>
+        <h1>Быстрый, безопасный VPN&nbsp;— <em>настроенный под вас.</em></h1>
+        <p class="hero-sub">Qubiq подключается в один клик и хранит настройки и учётные данные на вашем устройстве. Используйте подписку от вашего VPN-провайдера или собственные серверы.</p>
+        <ul class="pillars">
+          <li class="pillar">
+            <span class="icon-tile" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg></span>
+            <span class="pillar-text"><b>Быстрый</b><span>Выбирает отзывчивый сервер и подключается в один клик.</span></span>
+          </li>
+          <li class="pillar">
+            <span class="icon-tile" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></svg></span>
+            <span class="pillar-text"><b>Безопасный</b><span>Современные протоколы шифрования. Без аккаунта, рекламы и слежки.</span></span>
+          </li>
+          <li class="pillar">
+            <span class="icon-tile" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="4" x2="4" y1="21" y2="14"/><line x1="4" x2="4" y1="10" y2="3"/><line x1="12" x2="12" y1="21" y2="12"/><line x1="12" x2="12" y1="8" y2="3"/><line x1="20" x2="20" y1="21" y2="16"/><line x1="20" x2="20" y1="12" y2="3"/><line x1="2" x2="6" y1="14" y2="14"/><line x1="10" x2="14" y1="8" y2="8"/><line x1="18" x2="22" y1="16" y2="16"/></svg></span>
+            <span class="pillar-text"><b>Настраиваемый</b><span>Полностью интегрируется с вашим VPN-провайдером: брендинг, уведомления и описания серверов.</span></span>
+          </li>
+        </ul>
       </div>
 
       <div class="dl-panel" id="platforms">
         <div class="dl-panelhead">
-          <h2>Выберите платформу</h2>
+          <h2>Скачать Qubiq</h2>
           <span class="dl-release" id="rel-tag"></span>
         </div>
 
@@ -155,42 +167,39 @@
       </div>
     </section>
 
-    <div class="steps-row" id="how">
-      <div class="step-card reveal"><i>1</i><span><b>Добавьте источник</b><small>Подписка, ссылки, QR-код или файл</small></span></div>
-      <div class="step-card reveal"><i>2</i><span><b>Выберите сервер</b><small>Или автоматический выбор с учётом задержки</small></span></div>
-      <div class="step-card reveal"><i>3</i><span><b>Подключитесь</b><small>Управление из приложения, трея и виджетов</small></span></div>
-    </div>
-
-    <div class="band" aria-label="Поддерживаемые протоколы и транспорты">
-      <span>VLESS</span><span>VMess AEAD</span><span>Trojan</span><span>Shadowsocks</span><span>Hysteria2</span><span>WireGuard</span><span>SOCKS</span><span>TLS / REALITY</span><span>WebSocket</span><span>gRPC</span><span>XHTTP</span>
-    </div>
-
     <section class="features" id="features">
       <div class="feature">
-        <div class="feature-kicker">Быстро по умолчанию</div>
-        <h3>Выбор с учётом задержки</h3>
-        <p>Автоматический выбор и балансировка предпочитают отзывчивые
-        рабочие маршруты для новых подключений.</p>
-      </div>
-      <div class="feature">
-        <div class="feature-kicker">Просто каждый день</div>
+        <div class="feature-kicker">Быстрый</div>
         <h3>Подключение в один клик</h3>
-        <p>Окно приложения, трей, виджеты или быстрые настройки. Туннель
-        продолжает работать после закрытия приложения.</p>
+        <ul class="check-list">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Автовыбор предпочитает самый быстрый рабочий сервер</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Балансировка по минимальной задержке между несколькими входами</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Подключение из трея, виджетов или быстрых настроек</span></li>
+        </ul>
       </div>
       <div class="feature">
-        <div class="feature-kicker">Приватно по умолчанию</div>
-        <h3>Без аккаунта</h3>
-        <p>В приложении нет рекламы, аналитики, телеметрии и отчётов о
-        сбоях. Серверы и учётные данные остаются на вашем устройстве.</p>
+        <div class="feature-kicker">Безопасный</div>
+        <h3>Приватность по умолчанию</h3>
+        <ul class="check-list">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>VLESS + REALITY, Trojan, Hysteria2, WireGuard и другие</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Без аккаунта, аналитики, телеметрии и отчётов о сбоях</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>При сбое сервера трафик никогда не уходит напрямую без вашего ведома</span></li>
+        </ul>
+      </div>
+      <div class="feature">
+        <div class="feature-kicker">Настраиваемый</div>
+        <h3>Работает так, как удобно вам</h3>
+        <ul class="check-list">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Полная интеграция с провайдером: логотип, цвета и описания серверов</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Объявления провайдера, баннеры продления и напоминания об окончании</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Светлая и тёмная темы, компактный главный экран, 5 языков</span></li>
+        </ul>
       </div>
     </section>
 
     <div class="notebar">
-      <span><b>Глубокая настройка.</b> Qubiq поддерживает брендинг подписки,
-      метаданные и продвинутую конфигурацию для провайдеров и опытных
-      пользователей.</span>
-      <a class="nblink" href="docs.html?page=providers">Документация для провайдеров</a>
+      <span><b>Вы VPN-провайдер?</b> Управляйте брендингом, баннерами, напоминаниями и описаниями серверов прямо из подписки.</span>
+      <a class="nblink" href="docs.html?page=providers">Провайдерам →</a>
     </div>
   </main>
 

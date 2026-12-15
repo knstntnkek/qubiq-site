@@ -6,10 +6,10 @@
 <script src="language.js?v=20261127-3"></script>
 <script src="theme.js?v=20261129-1"></script>
 <meta name="theme-color" content="#0b0e15">
-<title>Qubiq — a cross-platform VPN client for your own servers</title>
-<meta name="description" content="Qubiq is a cross-platform VPN client built on the Xray core for macOS, Windows, Linux and Android — import your servers or subscription and connect in one click. No account, no app telemetry.">
-<meta property="og:title" content="Qubiq — one VPN client for your devices">
-<meta property="og:description" content="Cross-platform Xray client for macOS, Windows, Linux and Android. Your servers, your routing — no account, no app telemetry.">
+<title>Qubiq — fast, secure VPN client for macOS, Windows, Linux and Android</title>
+<meta name="description" content="Qubiq is a fast, secure VPN client for macOS, Windows, Linux and Android. Connect in one click, keep your credentials on your device, and get full integration with your VPN provider. No account, no app telemetry.">
+<meta property="og:title" content="Qubiq — fast, secure VPN, set up your way">
+<meta property="og:description" content="Free VPN client for macOS, Windows, Linux and Android: one-click connect, modern encrypted protocols and full integration with your VPN provider. No account, no app telemetry.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://knstntnkek.github.io/qubiq-site/">
 <meta property="og:site_name" content="Qubiq">
@@ -17,8 +17,8 @@
 <meta property="og:image:width" content="1024">
 <meta property="og:image:height" content="1024">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Qubiq — one VPN client for your devices">
-<meta name="twitter:description" content="Cross-platform Xray client for macOS, Windows, Linux and Android. Your servers, your routing — no account, no app telemetry.">
+<meta name="twitter:title" content="Qubiq — fast, secure VPN, set up your way">
+<meta name="twitter:description" content="Free VPN client for macOS, Windows, Linux and Android: one-click connect, modern encrypted protocols and full integration with your VPN provider. No account, no app telemetry.">
 <meta name="twitter:image" content="https://knstntnkek.github.io/qubiq-site/og.png">
 <link rel="canonical" href="https://knstntnkek.github.io/qubiq-site/">
 <link rel="alternate" hreflang="en" href="https://knstntnkek.github.io/qubiq-site/">
@@ -34,7 +34,7 @@
   "downloadUrl": "https://knstntnkek.github.io/qubiq-site/",
   "operatingSystem": "macOS, Windows, Linux, Android",
   "applicationCategory": "UtilitiesApplication",
-  "description": "A cross-platform VPN client built on the Xray core for phones, tablets and desktops. Use your own servers or subscription — no accounts, no analytics.",
+  "description": "A fast, secure VPN client built on the Xray core for macOS, Windows, Linux and Android. Use your VPN provider's subscription or your own servers — no accounts, no analytics.",
   "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
   "author": { "@type": "Person", "name": "Konstantin Barinov" }
 }
@@ -44,7 +44,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=20261129-2">
+<link rel="stylesheet" href="style.css?v=20261214-1">
 </head>
 <body>
 
@@ -63,6 +63,7 @@
     </a>
     <nav>
       <ul class="nav-links">
+        <li><a href="docs.html?page=providers">For providers</a></li>
         <li><a href="docs.html">Documentation</a></li>
         <li><a href="#" data-modal="modal-support">Support</a></li>
         <li><a class="lang-switch" href="ru/index.html" hreflang="ru" lang="ru" aria-label="Русская версия">RU</a></li>
@@ -74,17 +75,28 @@
   <main>
     <section class="hero">
       <div>
-        <span class="hero-eyebrow">macOS · Windows · Linux · Android</span>
-        <h1>One fast client for <em>all your VPN servers.</em></h1>
-        <p class="hero-sub">Import a subscription or server link, pick a node —
-        or let Qubiq choose a responsive one — and connect in one click.
-        No account. No app telemetry.</p>
-        <p class="hero-trust">Free · Xray core · Your servers, not a VPN provider</p>
+        <span class="hero-eyebrow">Free · macOS · Windows · Linux · Android</span>
+        <h1>Fast, secure VPN&nbsp;— <em>set up your way.</em></h1>
+        <p class="hero-sub">Qubiq connects in one click and keeps your settings and credentials on your device. Use a subscription from your VPN provider or your own servers.</p>
+        <ul class="pillars">
+          <li class="pillar">
+            <span class="icon-tile" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg></span>
+            <span class="pillar-text"><b>Fast</b><span>Picks a responsive server and connects in one click.</span></span>
+          </li>
+          <li class="pillar">
+            <span class="icon-tile" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></svg></span>
+            <span class="pillar-text"><b>Secure</b><span>Modern encrypted protocols. No account, no ads, no tracking.</span></span>
+          </li>
+          <li class="pillar">
+            <span class="icon-tile" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="4" x2="4" y1="21" y2="14"/><line x1="4" x2="4" y1="10" y2="3"/><line x1="12" x2="12" y1="21" y2="12"/><line x1="12" x2="12" y1="8" y2="3"/><line x1="20" x2="20" y1="21" y2="16"/><line x1="20" x2="20" y1="12" y2="3"/><line x1="2" x2="6" y1="14" y2="14"/><line x1="10" x2="14" y1="8" y2="8"/><line x1="18" x2="22" y1="16" y2="16"/></svg></span>
+            <span class="pillar-text"><b>Customizable</b><span>Fully integrates with your VPN provider: branding, notifications and server descriptions.</span></span>
+          </li>
+        </ul>
       </div>
 
       <div class="dl-panel" id="platforms">
         <div class="dl-panelhead">
-          <h2>Choose your platform</h2>
+          <h2>Download Qubiq</h2>
           <span class="dl-release" id="rel-tag"></span>
         </div>
 
@@ -155,41 +167,39 @@
       </div>
     </section>
 
-    <div class="steps-row" id="how">
-      <div class="step-card reveal"><i>1</i><span><b>Add your source</b><small>Subscription, share links, QR code or file</small></span></div>
-      <div class="step-card reveal"><i>2</i><span><b>Choose a server</b><small>Or use latency-aware automatic selection</small></span></div>
-      <div class="step-card reveal"><i>3</i><span><b>Connect once</b><small>Control it from the app, tray or widgets</small></span></div>
-    </div>
-
-    <div class="band" aria-label="Supported protocols and transports">
-      <span>VLESS</span><span>VMess AEAD</span><span>Trojan</span><span>Shadowsocks</span><span>Hysteria2</span><span>WireGuard</span><span>SOCKS</span><span>TLS / REALITY</span><span>WebSocket</span><span>gRPC</span><span>XHTTP</span>
-    </div>
-
     <section class="features" id="features">
       <div class="feature">
-        <div class="feature-kicker">Fast by default</div>
-        <h3>Latency-aware selection</h3>
-        <p>Automatic selection and multi-entry balancing prefer responsive
-        working paths for new connections.</p>
+        <div class="feature-kicker">Fast</div>
+        <h3>Connected in a click</h3>
+        <ul class="check-list">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Automatic selection prefers the fastest working server</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Least-latency balancing across multiple entries</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Connect from the tray, widgets or quick settings</span></li>
+        </ul>
       </div>
       <div class="feature">
-        <div class="feature-kicker">Easy every day</div>
-        <h3>Connect in one click</h3>
-        <p>Use the app window, tray, widgets or quick settings. The tunnel
-        can keep running after the app closes.</p>
+        <div class="feature-kicker">Secure</div>
+        <h3>Private by design</h3>
+        <ul class="check-list">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>VLESS + REALITY, Trojan, Hysteria2, WireGuard and more</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>No account, analytics, telemetry or crash reporting</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>If a server fails, traffic is never silently sent direct</span></li>
+        </ul>
       </div>
       <div class="feature">
-        <div class="feature-kicker">Private by design</div>
-        <h3>No account required</h3>
-        <p>The app has no ads, analytics, telemetry or crash reporting.
-        Servers and credentials stay on your device.</p>
+        <div class="feature-kicker">Customizable</div>
+        <h3>Works the way you do</h3>
+        <ul class="check-list">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Fully integrates with your provider: logo, colors and server descriptions</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Provider announcements, renewal banners and expiry reminders</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Light and dark themes, compact layout, 5 languages</span></li>
+        </ul>
       </div>
     </section>
 
     <div class="notebar">
-      <span><b>Deep customization.</b> Qubiq supports subscription branding,
-      metadata and advanced configuration for providers and power users.</span>
-      <a class="nblink" href="docs.html?page=providers">Provider documentation</a>
+      <span><b>Run a VPN service?</b> Control branding, banners, reminders and server descriptions right from your subscription.</span>
+      <a class="nblink" href="docs.html?page=providers">For providers →</a>
     </div>
   </main>
 
