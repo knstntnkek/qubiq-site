@@ -216,7 +216,7 @@ html[data-theme="light"] .theme-toggle .icon-moon { display: none; }
   display: grid;
   grid-template-columns: minmax(0, .95fr) minmax(430px, 1.05fr);
   gap: 54px;
-  align-items: center;
+  align-items: start;
   padding: 62px 0 40px;
 }
 .hero-eyebrow {
