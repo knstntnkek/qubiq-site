@@ -1,16 +1,16 @@
 {
   "schema": 2,
-  "tag": "v1.4.0",
-  "build": "68",
-  "published": "2026-12-16T22:26:17Z",
+  "tag": "v1.5.0",
+  "build": "71",
+  "published": "2026-12-18T13:29:06Z",
   "files": [
     {
       "name": "Qubiq-android-arm64.apk",
       "platform": "android",
       "arch": "arm64",
       "kind": "apk",
-      "bytes": 83252639,
-      "sha256": "488714e087e9fa442fa171330227762b2c28fa19085b51acbba164f72c0f4a5b",
+      "bytes": 83252415,
+      "sha256": "add347580548c542bb659f8e1072b5e51b3c1d5f6f01b8a34d6ef76d012c6d45",
       "url": "https://qubiq.online/downloads/Qubiq-android-arm64.apk"
     },
     {
@@ -18,8 +18,8 @@
       "platform": "linux",
       "arch": "aarch64",
       "kind": "deb",
-      "bytes": 37626084,
-      "sha256": "695de01cf645e99f19478e919f142ea42dcfdf6f7bd80ef1fd9b0c4653422f2f",
+      "bytes": 37617400,
+      "sha256": "c71f75cecb66949f7f8794e20c2287965b2f2c12988d8e0d18a983f55ac6ba1d",
       "url": "https://qubiq.online/downloads/Qubiq-linux-aarch64.deb"
     },
     {
@@ -27,8 +27,8 @@
       "platform": "linux",
       "arch": "aarch64",
       "kind": "rpm",
-      "bytes": 47259341,
-      "sha256": "dbd4ff2d4f6278f2b234c791c77c5c2d944096b625eacd0fe59b8763d0f6e255",
+      "bytes": 47260561,
+      "sha256": "d61b7cfa45e08195cc151ccfd8eb56187f0f0c8868d1ac551b2ef73dc16e9d91",
       "url": "https://qubiq.online/downloads/Qubiq-linux-aarch64.rpm"
     },
     {
@@ -36,8 +36,8 @@
       "platform": "linux",
       "arch": "aarch64",
       "kind": "zip",
-      "bytes": 51321223,
-      "sha256": "6f3c7bc7ed149292eb1429c4cc77a14f35191e509431353a73286ebdb2b2c728",
+      "bytes": 51322694,
+      "sha256": "0c64dedbf184ca771f1507186ea498943e6326a13b7f1215c72a6906d74fe154",
       "url": "https://qubiq.online/downloads/Qubiq-linux-aarch64.zip"
     },
     {
@@ -45,8 +45,8 @@
       "platform": "linux",
       "arch": "x86_64",
       "kind": "deb",
-      "bytes": 40227946,
-      "sha256": "c9d4fd464749eb027d24e1d172541093d2715edb956f497605accc9ce2aedd1b",
+      "bytes": 40232660,
+      "sha256": "7d80382f9e77852c184b1bb549621fd8f7b4e30a6d5c8a0174683885e54bf719",
       "url": "https://qubiq.online/downloads/Qubiq-linux-x86_64.deb"
     },
     {
@@ -54,8 +54,8 @@
       "platform": "linux",
       "arch": "x86_64",
       "kind": "rpm",
-      "bytes": 50173671,
-      "sha256": "d4e6af97e30f77553f73a0259920a0f4c62b12446b9785f05db53794faa6b1f1",
+      "bytes": 50178374,
+      "sha256": "59fe5525b0572e7962ea98e7ec0abf354cd3da0f30d389817c6cfeef509b3718",
       "url": "https://qubiq.online/downloads/Qubiq-linux-x86_64.rpm"
     },
     {
@@ -63,8 +63,8 @@
       "platform": "linux",
       "arch": "x86_64",
       "kind": "zip",
-      "bytes": 54987931,
-      "sha256": "4d7c6619fd92ef5650d622ee8e7c7bc6140bd363d71b04f38f44039f99c855ed",
+      "bytes": 54990304,
+      "sha256": "7e265ceea81f6f556ef1dcfb7d4b0c7936d21b07feab811a8460e6316e50e253",
       "url": "https://qubiq.online/downloads/Qubiq-linux-x86_64.zip"
     },
     {
@@ -72,8 +72,8 @@
       "platform": "macos",
       "arch": "arm64",
       "kind": "dmg",
-      "bytes": 49913050,
-      "sha256": "09db008dea36365c2660a6167f1ab71ffd093d839b508011a1e5a3c5604e0ce4",
+      "bytes": 49917710,
+      "sha256": "1372ae767fdbd240c04e489f058ac3a428cc33cb21ff1f4fe5369d06d89acbb7",
       "url": "https://qubiq.online/downloads/Qubiq-macos-arm64.dmg"
     },
     {
@@ -81,8 +81,8 @@
       "platform": "macos",
       "arch": "x86_64",
       "kind": "dmg",
-      "bytes": 54086661,
-      "sha256": "bfa054f78cc9c84066ec2bc4779af2861fe50ea2259c4c03fa7445a8500f137e",
+      "bytes": 54097719,
+      "sha256": "17cb204cd857881e553cf7f136e6b4d22d527d31924f1e9c030701f7ba46b482",
       "url": "https://qubiq.online/downloads/Qubiq-macos-x86_64.dmg"
     },
     {
@@ -90,8 +90,8 @@
       "platform": "windows",
       "arch": "amd64",
       "kind": "exe",
-      "bytes": 37899520,
-      "sha256": "d290447444681c814fc46e0741d7edc4144f1814d77d61db8a8ce557eff5c993",
+      "bytes": 37905070,
+      "sha256": "167cc5224ccb7ff96ad2c6c24b2ebbbe521fe774a5b40aba126ab8babd3520ef",
       "url": "https://qubiq.online/downloads/Qubiq-windows-amd64.exe"
     },
     {
@@ -99,8 +99,8 @@
       "platform": "windows",
       "arch": "amd64",
       "kind": "zip",
-      "bytes": 57727083,
-      "sha256": "5d785d065dcac919a96a2af8978f9e7cc43ff85fe43710ba142d5467d01bc3f2",
+      "bytes": 57723411,
+      "sha256": "2739842c55d286150a24a909832279e616bd907dcb99ac997b8d143f5f20e2f1",
       "url": "https://qubiq.online/downloads/Qubiq-windows-amd64.zip"
     }
   ]
